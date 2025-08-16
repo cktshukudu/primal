@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primal Intelligence | AI-Powered Business Automation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.12.0/dist/cdn.min.js"></script>
+        <link rel="stylesheet" href="/css/style.css">
+</head>
+<body x-data="{ mobileMenuOpen: false, scrolled: false }" 
+      @scroll.window="scrolled = window.scrollY > 50" 
+      :class="{ 'scrolled': scrolled }">
+    
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" :class="{ 'scrolled': scrolled }">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="logo-primary">PRIMAL</span>
+                <span class="logo-secondary">INTELLIGENCE</span>
+            </a>
+            <button class="navbar-toggler" type="button" @click="mobileMenuOpen = !mobileMenuOpen">
+                <i class="bi" :class="mobileMenuOpen ? 'bi-x' : 'bi-list'"></i>
+            </button>
+            <div class="collapse navbar-collapse" :class="{ 'show': mobileMenuOpen }">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home" @click="mobileMenuOpen = false">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#product" @click="mobileMenuOpen = false">Product</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" @click="mobileMenuOpen = false">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" @click="mobileMenuOpen = false">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary ms-lg-3" @click="mobileMenuOpen = false">Request Demo</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Business Automation</h1>
+                    <p class="hero-subtitle">Primal Intelligence enables enterprises to optimize operations through intelligent automation. Our AI solutions transform workflows, reduce costs, and drive efficiency.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary me-3">Get Started</a>
+                        <a href="#product" class="btn btn-outline-light">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-graphic">
+                        <div class="ai-particle"></div>
+                        <div class="ai-particle"></div>
+                        <div class="ai-particle"></div>
+                        <div class="ai-core"></div>
+                        <!-- South African Themed Robot -->
+                        <div class="sa-robot">
+                            <div class="robot-head">
+                                <div class="robot-eye eye-left"></div>
+                                <div class="robot-eye eye-right"></div>
+                                <div class="robot-mouth"></div>
+                            </div>
+                            <div class="robot-body"></div>
+                            <div class="robot-arm arm-left"></div>
+                            <div class="robot-arm arm-right"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Highlights Section -->
+    <section class="product-highlights">
+        <div class="container">
+            <h3>OUR FLAGSHIP SOLUTION</h3>
+            <div class="row">
+                <div class="col-md-12 mb-4">
+                    <div class="highlight-card">
+                        <i class="bi bi-robot"></i>
+                        <h4>Business Optimization</h4>
+                        <p>Our AI platform analyzes and automates complex business processes, reducing operational costs by up to 70% while improving accuracy and compliance. Continuous monitoring and real-time adjustments for peak efficiency.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-4 mb-4">
+                    <div class="highlight-card">
+                        <i class="bi bi-speedometer2"></i>
+                        <h4>Process Automation</h4>
+                        <p>Transform manual workflows into automated systems with our intelligent process automation technology.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="highlight-card">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <h4>Performance Optimization</h4>
+                        <p>AI-driven insights continuously improve your operations for maximum efficiency and cost savings.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="highlight-card">
+                        <i class="bi bi-shield-check"></i>
+                        <h4>Compliance Assurance</h4>
+                        <p>Automated compliance monitoring that adapts to regulatory changes in real-time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">OUR TECHNOLOGY</span>
+                <h2 class="section-title">How We Enable Business Transformation</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+                        <h3>AI-Powered Automation</h3>
+                        <p>Our proprietary algorithms identify automation opportunities and implement solutions with minimal human intervention.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h3>Real-Time Optimization</h3>
+                        <p>Continuous analysis of operational data to identify and implement efficiency improvements.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-bar-chart-line"></i>
+                        </div>
+                        <h3>Actionable Insights</h3>
+                        <p>Clear, data-driven recommendations to help you make better business decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Remote team working" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="section-header">
+                        <span class="section-subtitle">OUR STORY</span>
+                        <h2 class="section-title">The Future of Work is Remote</h2>
+                    </div>
+                    <p>Founded in 2025, Primal Intelligence is a fully remote team of AI experts, engineers, and business process specialists. We've built our company around the principle that technology should enable businesses to work smarter, not harder.</p>
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number counter-animate" x-data="{ count: 0, target: 18 }" x-intersect="() => { let interval = setInterval(() => { count++; if (count >= target) clearInterval(interval); }, 30) }" x-text="3">0</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number counter-animate" x-data="{ count: 0, target: 12 }" x-intersect="() => { let interval = setInterval(() => { count++; if (count >= target) clearInterval(interval); }, 20) }" x-text="3"></div>
+                            <div class="stat-label">Projects Completion</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number counter-animate" x-data="{ count: 0, target: 100 }" x-intersect="() => { let interval = setInterval(() => { count++; if (count >= target) clearInterval(interval); }, 10) }" x-text="count + '+'" >0</div>
+                            <div class="stat-label">Years Combined Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>See how our AI automation solutions can optimize your operations and reduce costs.</p>
+                <a href="#contact" class="btn btn-light">Request Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2 class="section-title">Let's Automate Your Future</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <form id="contactForm" class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="company" placeholder="Company">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" rows="5" placeholder="How can we help?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <div id="formSuccess" class="form-success">
+                            Thank you for your message! We'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="bi bi-globe"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Fully Remote Team</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@primalintel.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-calendar-check"></i>
+                            <div>
+                                <h4>Demo Requests</h4>
+                                <p>Schedule a call with our team</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="row">
+                    <div class="col-lg-5 mb-4">
+                        <div class="footer-brand">
+                            <span class="logo-primary">PRIMAL</span>
+                            <span class="logo-secondary">INTELLIGENCE</span>
+                        </div>
+                        <p class="footer-description">Enabling business transformation through AI-powered automation. We're building the future of intelligent enterprise solutions.</p>
+                        
+                        <!-- Newsletter Signup -->
+                        <div class="newsletter-section">
+                            <h5 style="font-size: 1rem; margin-bottom: 1rem;">Stay Updated</h5>
+                            <form class="newsletter-form" id="newsletterForm">
+                                <input type="email" placeholder="Enter your email" required>
+                                <button type="submit">Subscribe</button>
+                            </form>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" title="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" title="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <h5>Product</h5>
+                        <ul>
+                            <li><a href="#product">Features</a></li>
+                            <li><a href="#about">Solutions</a></li>
+                            <li><a href="#contact">Pricing</a></li>
+                            <li><a href="#contact">Demo</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <h5>Company</h5>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Press</a></li>
+                            <li><a href="#contact">Blog</a></li>
+                        </ul>
+                    </div>
+      
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Primal Intelligence. All rights reserved. Empowering businesses with AI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="/js/primal.js"></script>
+</body>
+</html>
